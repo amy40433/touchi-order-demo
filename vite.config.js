@@ -17,5 +17,10 @@ export default defineConfig({
 
   preview: {
     host: '0.0.0.0'
+  },
+  css: {
+  modules: {
+    generateScopedName: '_[hash:base64:8]'
   }
+},
 })
