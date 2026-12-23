@@ -38,3 +38,10 @@ jobs:
           echo "Demo credentials received"
           npm run build
 
+      - name: Deploy to Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_HOSTING_DEPLOY_KEY }}
+          projectId: touchi-order-demo
+          channelId: live
+
