@@ -3,10 +3,10 @@
     <section class="touchi-login-card" aria-label="甜點管理員登入">
       <a class="touchi-login-logo" href="/" aria-label="返回甜點首頁">
         <h1 class="demo-logo">甜點訂購網站</h1>
-      </a>      
+      </a>
       <h1>管理後台登入</h1>
       <div class="touchi-login-eyebrow">TOU CHI DESSERT / ADMIN</div>
-      <p class="touchi-login-intro">僅限授權管理員使用，請輸入你的登入帳號。</p>
+      <p class="touchi-login-intro">此為展示帳號，可直接登入體驗</p>
       <form @submit.prevent="handleSubmit">
         <label for="touchi-admin-email">電子郵件 Email</label>
         <input id="touchi-admin-email" v-model.trim="email" type="email" autocomplete="username" required
@@ -14,7 +14,8 @@
         <label for="touchi-admin-password">密碼 Password</label>
         <input id="touchi-admin-password" v-model="password" type="password" autocomplete="current-password" required
           placeholder="請輸入密碼" :disabled="busy || !adminAuthConfigured" />
-        <p v-if="!adminAuthConfigured" class="touchi-login-error" role="alert">尚未設定 Firebase Web App。請依 .env.example 建立 .env.local，並重新啟動開發伺服器。</p>
+        <p v-if="!adminAuthConfigured" class="touchi-login-error" role="alert">尚未設定 Firebase Web App。請依 .env.example 建立
+          .env.local，並重新啟動開發伺服器。</p>
         <p v-if="error" class="touchi-login-error" role="alert">{{ error }}</p>
         <button class="touchi-login-submit" type="submit" :disabled="busy || !adminAuthConfigured">{{ busy ? '登入驗證中…' :
           '登入管理後台' }}</button>
@@ -30,8 +31,13 @@ import { ref } from 'vue'
 import logo from '../assets/images/logo-w.png'
 import { adminAuthConfigured, signInAdmin } from '../lib/firebaseAdminAuth.js'
 const emit = defineEmits(['logged-in'])
-const email = ref('')
-const password = ref('')
+const isDemo = import.meta.env.VITE_APP_MODE === 'demo'
+const email = ref(
+  isDemo ? import.meta.env.VITE_DEMO_EMAIL || '' : ''
+)
+const password = ref(
+  isDemo ? import.meta.env.VITE_DEMO_PASSWORD || '' : ''
+)
 const busy = ref(false)
 const error = ref('')
 async function handleSubmit() {
@@ -129,13 +135,14 @@ input {
   box-sizing: border-box;
   width: 100%
 }
+
 input:-internal-autofill-selected {
-    background-color: #ffedd7!important;
+  background-color: #ffedd7 !important;
 }
 
 input:focus-visible {
-    border: 1px solid #928178;
-    outline: none;
+  border: 1px solid #928178;
+  outline: none;
 }
 
 .touchi-login-submit {
