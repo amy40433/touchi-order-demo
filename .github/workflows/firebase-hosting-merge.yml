@@ -25,17 +25,16 @@ jobs:
           node-version: 22
 
       - run: npm ci
-
       - name: Build
-        run: npm run build
         env:
           VITE_APP_MODE: demo
           VITE_DEMO_EMAIL: ${{ secrets.VITE_DEMO_EMAIL }}
           VITE_DEMO_PASSWORD: ${{ secrets.VITE_DEMO_PASSWORD }}
-
-      - uses: FirebaseExtended/action-hosting-deploy@v0
-        with:
-          firebaseServiceAccount: ${{ secrets.FIREBASE_HOSTING_DEPLOY_KEY }}
-          projectId: touchi-order-demo
-          channelId: live
+        run: |
+          if [ -z "$VITE_DEMO_EMAIL" ] || [ -z "$VITE_DEMO_PASSWORD" ]; then
+            echo "Demo credentials missing"
+            exit 1
+          fi
+          echo "Demo credentials received"
+          npm run build
 
