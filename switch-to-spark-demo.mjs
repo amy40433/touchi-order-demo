@@ -1,4 +1,4 @@
-// 偷吃甜點 Firebase Spark 展示版轉換工具
+// 甜點 Firebase Spark 展示版轉換工具
 // 適用 touchi-order-firebase 1.21.0
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises'

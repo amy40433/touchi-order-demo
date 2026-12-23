@@ -30,7 +30,7 @@ const seed = {
     }
   ],
   steps: [
-    { id: 1, title: '選擇蛋糕', englishSubtitle: 'STEP / CAKES', heading: '今天想偷吃什麼？', description: '挑選喜歡的口味，自由調整數量。' },
+    { id: 1, title: '選擇蛋糕', englishSubtitle: 'STEP / CAKES', heading: '今天想什麼？', description: '挑選喜歡的口味，自由調整數量。' },
     { id: 2, title: '加購選項', englishSubtitle: 'STEP 02 / EXTRAS', heading: '讓甜點多一點儀式感', description: '加購蠟燭、餐盤，讓每一次偷吃都更剛好。' },
     { id: 3, title: '訂購資訊', englishSubtitle: 'STEP / CONTACT', heading: '留下你的訂購資訊', description: '我們會使用這些資訊確認訂單及安排取貨。' },
     { id: 4, title: '確認訂單', englishSubtitle: 'STEP 04 / REVIEW', heading: '再確認一次訂單吧！', description: '請確認訂購內容及聯絡資訊。' }

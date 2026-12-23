@@ -8,6 +8,7 @@ select,
 textarea {
   touch-action: manipulation;
 }
+
 :root {
   font-family: 'DM Sans', 'Noto Sans TC', system-ui, sans-serif;
   color: #3a3e39;
@@ -832,7 +833,7 @@ a {
   max-width: 1230px;
   margin: auto;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   padding: 24px 30px 35px;
   gap: 20px;
   font-size: 15px;
@@ -935,7 +936,6 @@ body {
   display: flex;
   gap: 12px;
   position: relative;
-  z-index: 999;
 }
 
 .footer-actions .button-spacer {
@@ -2004,13 +2004,19 @@ cropper-canvas {
   .main-container {
     margin: 20px auto 75px;
   }
+
   .hero-kicker {
     font-size: 13px;
     letter-spacing: 2px;
     font-weight: 400;
   }
-  .hero p{
+
+  .hero p {
     font-size: 14px;
+  }
+
+  .footer-actions {
+    z-index: 999;
   }
 
 }

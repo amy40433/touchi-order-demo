@@ -1,4 +1,4 @@
-# 偷吃甜點訂購網站 · Firebase 版
+# 甜點訂購網站 · Firebase 版
 
 Vue 3 / Vite 前台、管理後台、Firebase Authentication、Cloud Firestore、Cloud Functions 與 Firebase Hosting。
 

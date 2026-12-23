@@ -2,7 +2,8 @@
   <div class="admin-app">
     <aside class="admin-sidebar">
       <a href="/" class="admin-brand">
-        <img alt="logo" :src="logo" />
+        <h1 class="demo-logo">甜點訂購網站</h1>
+        <!-- <img alt="logo" :src="logo" /> -->
         <small>ADMIN ｜ 管理後台</small>
       </a>
       <!-- 手機版 MENU / CLOSE：同一按鈕控制三條線變為 X，參照作品集的互動寫法。 -->
@@ -916,7 +917,7 @@
       </div>
     </Teleport>
 
-    <div v-if="manualOpen" class="selection-modal-overlay" @click.self="manualOpen = false">
+    <div v-if="manualOpen" class="selection-modal-overlay">
       <div class="selection-modal manual-order-modal" role="dialog" aria-modal="true" aria-label="手動新增訂單">
         <h3>{{ manualEditingId ? '編輯訂單' : '手動新增訂單' }}</h3>
         <p>適用 LINE、朋友或其他非網站訂單，建立後會一起計入每週製作統計。</p>

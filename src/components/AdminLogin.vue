@@ -1,8 +1,8 @@
 <template>
   <main class="touchi-login-page">
-    <section class="touchi-login-card" aria-label="偷吃甜點管理員登入">
-      <a class="touchi-login-logo" href="/" aria-label="返回偷吃甜點首頁">
-        <img :src="logo" alt="偷吃甜點" />
+    <section class="touchi-login-card" aria-label="甜點管理員登入">
+      <a class="touchi-login-logo" href="/" aria-label="返回甜點首頁">
+        <h1 class="demo-logo">甜點訂購網站</h1>
       </a>      
       <h1>管理後台登入</h1>
       <div class="touchi-login-eyebrow">TOU CHI DESSERT / ADMIN</div>

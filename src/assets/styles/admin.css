@@ -20,7 +20,10 @@ textarea {
 button {
   color: #3e3a39;
 }
-
+.demo-logo{
+  color: #3e3a39;
+    font-family: jf-openhuninn-2\.1;
+}
 .admin-sidebar {
   width: 246px;
   flex: none;
@@ -1783,6 +1786,11 @@ button {
 .admin-app .group-header-actions .card-dots {
   background: transparent !important
 }
+
+  .admin-app .admin-brand .demo-logo{
+    margin: 0;
+    color: #fff;
+  }
 
 .admin-app .category-tabs {
   display: flex;
@@ -4398,6 +4406,7 @@ body.touchi-admin-menu-open {
     align-items: flex-start;
     max-width: calc(100% - 94px);
   }
+
 
   .admin-app .admin-brand img {
     max-width: 174px;

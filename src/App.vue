@@ -9,7 +9,7 @@
   <main v-else-if="cloudCheckoutMode && catalogError"
     style="min-height:100vh;display:grid;place-items:center;background:#f4f1ec;padding:24px">
     <div style="width:min(100%,460px);background:white;padding:36px;border-radius:16px;text-align:center;line-height:1.8">
-      <h2>偷吃甜點訂購</h2>
+      <h2>甜點訂購</h2>
       <p>{{ catalogError }}</p>
       <button type="button" @click="reloadCatalog">重新載入</button>
     </div>
@@ -18,7 +18,8 @@
   <div v-else class="site-shell">
     <header class="site-header">
       <a class="wordmark" href="#" @click.prevent="jump(0)">
-        <img alt="logo" :src="logo" />
+        <h1 class="demo-logo">甜點訂購網站</h1>
+        <!-- <img alt="logo" :src="logo" /> -->
       </a>
       <div class="header-right">
         <span class="header-caption">ORDER ONLINE</span>
@@ -30,7 +31,7 @@
       <section class="hero">
         <div class="hero-inner">
           <span class="hero-kicker">Sneak a Bite. Sweeten Your Life.</span>
-          <h1>偷吃不是罪 生活甜一點</h1>
+          <h1>讓生活多一點甜</h1>
           <p>讓我們為你製造一點甜。</p>
           <span class="hero-decor">TOU CHI / MADE WITH LOVE</span>
         </div>
@@ -43,7 +44,7 @@
         <h2>訂單資料已送出</h2>
         <p class="order-complete-id">訂單編號：{{ completedOrder.id }}</p>
         <p v-if="cloudCheckoutMode">
-          這是作品集展示訂單。<br>請勿填寫真實個資或進行付款。
+          這是測試版。<br>請勿填寫真實個資或進行付款。
         </p>
 
         <p v-else>
@@ -106,8 +107,7 @@
     </main>
     <div class="footer-line"></div>
     <footer class="site-footer">
-      <span>LINE:@665wtutu</span>
-      <span>Copyright © 2026 Tou Chi Dessert All Rights Reserved</span>
+      <span>Copyright © 2026 All Rights Reserved</span>
     </footer>
   </div>
 </template>
@@ -649,7 +649,7 @@ function copyOrder() {
     )
   const c = customer.value
   const text = [
-    '【偷吃甜點｜訂購內容】',
+    '【甜點｜訂購內容】',
     ...items,
     ...selectedAddons.value.map(
       (x) => `${x.title}：${x.name}${x.price == null ? '' : `（NT$ ${x.price}）`}`,
