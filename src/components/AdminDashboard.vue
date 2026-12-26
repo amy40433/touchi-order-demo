@@ -32,7 +32,7 @@
       <div v-if="MenuOpen" id="admin-menu" class="admin-menu-overlay" role="presentation" @click.self="closeMenu">
         <nav class="admin-menu-panel" aria-label="管理後台手機選單">
           <a href="/" class="admin-brand">
-            <img alt="logo" :src="logo" />
+            <h1 class="demo-logo">甜點訂購網站</h1>
             <small>ADMIN ｜ 管理後台</small>
           </a>
           <div class="admin-menu-links">
